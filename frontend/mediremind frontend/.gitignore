@@ -1,0 +1,21 @@
+# React
+**/node_modules/
+**/dist/
+
+# Java
+**/target/
+*.class
+
+# Environment variables
+**/.env
+**/.env.*
+
+# Database credentials
+backend/src/main/resources/application.properties
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log

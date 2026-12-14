@@ -1,0 +1,9 @@
+export { Dashboard } from './dashboard/Dashboard.jsx';
+export { Medicines } from './medicines/Medicines.jsx';
+export { Schedule } from './schedule/Schedule.jsx';
+export { CalendarView } from './calendar/CalendarView.jsx';
+export { History } from './history/History.jsx';
+export { Analytics } from './analytics/Analytics.jsx';
+export { Orders } from './orders/Orders.jsx';
+export { Profile } from './profile/Profile.jsx';
+export { Settings } from './settings/Settings.jsx';
